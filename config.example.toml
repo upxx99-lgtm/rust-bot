@@ -1,0 +1,6 @@
+# Скопируй этот файл в config.toml и заполни. config.toml на GitHub не загружай!
+api_key = "nvapi-ВСТАВЬ_СВОЙ_КЛЮЧ"
+model = "deepseek-ai/deepseek-v4.1-flash"
+server = "localhost:25565"
+bot_name = "Pomoshnik"
+owner = "ТВОЙ_НИК"
